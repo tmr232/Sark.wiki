@@ -12,7 +12,7 @@ A natural extension to creating and analyzing graphs, is plotting them. IDA prov
 The `NXGraph` constructor takes several arguments:
 
 Argument | Desctription
--|-
+-----|-----
 graph | the graph to plot
 title | (opt.) title for the graph
 handler | (opt.) a default handler for nodes
@@ -25,7 +25,7 @@ After an `NXGraph` is created, use `.Show()` to display it.
 To allow different types of node data, `NXGraph` uses node handlers. Node handlers inherit from `sark.ui.BasicNodeHandler` and implement the callbacks required for them (all are optional).
 
 Callback | Usage
--|-
+-----|-----
 on_get_text | returns the text to display for the node
 on_click | handles a click on the node. Return `True` to set the cursor on it.
 on_double_click | same as `on_click`
@@ -36,6 +36,6 @@ on_frame_color | returns the frame (border) color for the node
 There are 2 existing handlers you can use.
 
 Handler | Info
--|-
+-----|------
 `BasicNodeHandler` | The most basic handler. Calls `str` to get node text, and nothing else. This is the default handler for `NXGraph`.
 `AddressNodeHandler` | Assumes all nodes are IDB addresses. For node text, it shows the address' name if it exists, or a hex address otherwise. On double click, it jumps to the clicked address.
