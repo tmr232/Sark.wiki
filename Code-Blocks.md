@@ -41,7 +41,8 @@ Using NetworkX's functionality, it is easy to trace routes in the graph.
 >>> import networkx as nx
 >>> func = sark.Function()
 >>> graph = sark.get_nx_graph(func.ea)
->>> start_address = sark.get_block_start(func.startEA)  # The `get_block_start(ea)` is short for `get_codeblock(ea).startEA`
+>>> start_address = sark.get_block_start(func.startEA)  # The `get_block_start(ea)`
+                                                        # is short for `get_codeblock(ea).startEA`
 >>> end_address = sark.get_block_start(func.endEA - 1)  # Remember, `endEA` is outside the function!
 >>> path = nx.shortest_path(graph, start_address, end_address)
 >>> print "From {} to {}".format(hex(start_address), hex(end_address))
