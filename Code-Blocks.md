@@ -10,7 +10,7 @@ If you ever looked at a function in the Graph-View, you know what code blocks ar
 Sark's `CodeBlock` object inherits from the `idaapi.BasicBlock` objects, and adds a few handy members.
 
 Member | Usage
--|-
+-----|-----
 lines | the lines in the block, as a generator
 next | successor nodes, as a generator
 prev | predecessor nodes, as a generator
