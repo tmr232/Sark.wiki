@@ -15,7 +15,7 @@ Cross references are a core concept in IDA. They provide us with links between d
 Sark xrefs are pretty compact objects:
 
 Member | Usage
--|-
+----|----
 frm | xref source address
 to | xref destination address
 iscode | is code xref
@@ -27,7 +27,7 @@ type | `XrefType` object
 To make querying the type of the xref as easy as possible, the `XrefType` object was created:
 
 Member | Usage
--|-
+----|----
 name | a string representing the type, mainly for display
 type | the numeric type constant, as per IDA SDK
 is_call | is the xref a call
