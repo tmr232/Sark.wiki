@@ -1,7 +1,7 @@
 Sark also has a lot of functionality outside of the core objects.
 
 Function | Description
--|-
+-------|---------
 `sark.get_func(func_ea)` | takes an `idaapi.func_t` or an address and returns a `func_t`
 `sark.get_ea(func_ea)` | the other way around
 `sark.fix_addresses(start=None, end=None)` | returns a `start, end` pair, where `None` is replaced with the start-address and end-address of the IDB accordingly
