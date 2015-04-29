@@ -16,7 +16,7 @@ mov
 Out of their members,
 
 Member | Usage
--|-
+-----|-----
 operands | list of operands
 mnem | opcode mnemonic
 has_reg | is a reg used in the instruction
@@ -37,7 +37,7 @@ eax + 8
 ```
 
 Member | Usage
--|-
+-----|-----
 n | operand index in instruction
 type | numeric type a la IDA SDK
 size | data size of the operand
