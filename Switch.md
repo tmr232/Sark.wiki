@@ -21,7 +21,7 @@ The switch-case is a common construct in compiled code, and IDA is doing a great
 It provides the following members
 
 Member | Usage
--|-
+-----|-----
 targets | switch target addresses
 cases | switch case values
 pairs | iterator of `(case, target)` pairs
