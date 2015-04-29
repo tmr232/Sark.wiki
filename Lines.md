@@ -43,12 +43,12 @@ It allows you to get, as well as set comments. Each change to the comments will 
 ### Line Xrefs
 
 Provide access to `Xref` objects describing the line's cross references.
-`Xref` objects will be discussed later.
+`Xref` objects will be [[discussed later|Xrefs]].
 
 ### Instructions
 
 Provide access to the line's instructions, down to the single operand.
-`Instruction` objects will be discussed later.
+`Instruction` objects will be [[discussed later|Instructions]].
 
 ### Getting Lines
 
