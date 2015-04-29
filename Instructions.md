@@ -46,7 +46,7 @@ is_write | is the operand written to
 reg | the register used in the operand
 text | the operand text, as displayed in IDA
 
-Note that the `.reg` member (and derived functionality) fails (quite miserably) on `x86_64`  operands using more than one register, such as `[eax + ebx + 10]`. It is possible to decode them correctly, but Sark does not support that yet.
+Note that the `.reg` member (and derived functionality) fails (quite miserably) on `x86` and `x86_64`  operands using more than one register, such as `[eax + ebx + 10]`. It is possible to decode them correctly, but Sark does not support that yet.
 
 ### Getting Instructions
 
