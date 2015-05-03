@@ -1,3 +1,15 @@
+## Usage
+
+Using Windows 8.1 `http.sys`. Before `MS15-034`.
+
+```Python
+draw_call_graph(sark.Function(name="_UlpParseRange@32").ea, to=True, distance=4)
+```
+
+![](https://github.com/tmr232/Sark/blob/media-only/media/httpsys8.1_callgraph.png)
+
+## Code
+
 ```python
 import sark
 import networkx as nx
