@@ -8,4 +8,5 @@ This tutorial will show you the basics of Sark, to get you started right away.
 
 ![](https://github.com/tmr232/Sark/blob/media-only/media/meme_bring_in_the_logic_probe_small.jpg)
 
-If case you were wondering "why name software after a villain?", that's why. He uses a logic probe.
+Why name software after a villain?  
+That's why.
