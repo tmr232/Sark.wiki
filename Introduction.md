@@ -7,6 +7,3 @@ Sark, (named after the notorious Tron villain,) is an object-oriented scripting 
 This tutorial will show you the basics of Sark, to get you started right away.
 
 ![](https://github.com/tmr232/Sark/blob/media-only/media/meme_bring_in_the_logic_probe_small.jpg)
-
-Why name software after a villain?  
-That's why.
