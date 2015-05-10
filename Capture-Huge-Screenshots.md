@@ -1,3 +1,11 @@
+# Sample
+
+Click on the image for full scale screenshot.
+
+**Warning:** really big image file.
+
+[![](http://i.imgur.com/jwBDM8Dl.png)](http://i.imgur.com/jwBDM8D.png)
+
 # Code
 ```python
 import sark.qt
