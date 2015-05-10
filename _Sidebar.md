@@ -18,3 +18,4 @@
  * [[Miscellaneous]]
 * Examples
  * [[Plotting a Call-Graph]]
+ * [[Capture Huge Screenshots]]
